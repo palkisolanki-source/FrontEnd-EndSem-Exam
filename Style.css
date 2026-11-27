@@ -1,0 +1,25 @@
+
+:root {
+    --bg: #f4f4f4;
+    --text: #222222;
+    --card: #ffffff;
+    --accent: #007bff;
+}
+
+body.dark {
+    --bg: #222222;
+    --text: #ffffff;
+    --card: #333333;
+    --accent: #66b2ff;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    background-color: var(--card);
+    color: var(--text);
+}
